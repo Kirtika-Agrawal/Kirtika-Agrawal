@@ -1,7 +1,7 @@
-<h1 align="center">Hi, I'm Kirtika 👋</h1>
+<h1 align="center">Hi, I'm Kirtika <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=560&height=40&lines=Computer+science+student+at+VIT;Full-stack+developer+in+Java+and+JavaScript;Building+SlotSync+and+more" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=560&height=40&lines=Computer+science+student+at+VIT;Full-stack+developer+in+Java+and+JavaScript;Always+learning+new+things" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -17,6 +17,7 @@
         <li>🎓 Second-year B.Tech student in Computer Science and Engineering at VIT</li>
         <li>💻 I build full-stack web apps with Java, Spring Boot, React and Node.js</li>
         <li>🧩 Currently building <b>SlotSync</b>, a scheduler that finds when a whole study group is free</li>
+        <li>  :technologist: I love using Software as a solution for every `Problem` </li>
         <li>📚 Practising data structures and algorithms</li>
       </ul>
     </td>
