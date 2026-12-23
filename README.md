@@ -8,7 +8,9 @@
   <img src="https://komarev.com/ghpvc/?username=Kirtika-Agrawal&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-## About me
+## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
+
+<picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
 
 <table>
   <tr>
@@ -16,7 +18,7 @@
       <ul>
         <li>🎓 Second-year B.Tech student in Computer Science and Engineering at VIT</li>
         <li>💻 I build full-stack web apps with Java, Spring Boot, React and Node.js</li>
-        <li>🧩 Currently building <b>SlotSync</b>, a scheduler that finds when a whole study group is free</li>
+        <li>🧩 Currently building <b>SlotSync</b>, and more.</li>
         <li>  :technologist: I love using Software as a solution for every `Problem` </li>
         <li>📚 Practising data structures and algorithms</li>
       </ul>
@@ -88,7 +90,7 @@
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white)
 
-## Connect with me
+## <picture> <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Connect-with-me.gif?raw=true" width="100px"> </picture> Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/kirtikaagrawal9928405)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kirtika-Agrawal)
